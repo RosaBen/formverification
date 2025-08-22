@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="http://localhost:5502">Accueil</a></li>
+        <li><a href="http://localhost:5502/FormSent">FormSent</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div id="popup" class="popup hidden">
+      <div class="popup-content">
+        <span id="popup-close">&times;</span>
+        <p id="popup-message"></p>
+      </div>
+    </div>
+    <form action="/FormSent">
+      <label for="first_name">Prenom</label>
+      <input type="text" id="first_name" name="first_name">
+      <label for="last_name">Nom</label>
+      <input type="text" id="last_name" name="last_name">
+      <label for="age">Age</label>
+      <input type="number" name="age" id="age">
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email">
+      <label for="email_confirmation">Confirmer l'email</label>
+      <input type="email" name="email_confirmation" id="email_confirmation">
+      <label for="password">Mot de passe</label>
+      <input type="password" name="password" id="password">
+      <label for="password_confirmation">Confirmer le mot de passe</label>
+      <input type="password" name="password_confirmation" id="password_confirmation">
+      <input type="checkbox" name="cgu" id="cgu">
+      <label for="cgu">Accepter les CGU</label>
+      <button type="submit" id="submitBtn">Enregistrer</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
